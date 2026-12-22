@@ -99,6 +99,7 @@ Contribution guidelines:
 ## Portugal
 * [Careerjet](https://www.careerjet.pt/)
 * [ITJobs](https://www.itjobs.pt/) (EN)
+* [Jobwelo](https://jobwelo.com/)
 * [Porto. for talent](https://portofortalent.com/) (EN, jobs in Porto)
 
 ## Rusian Federation
