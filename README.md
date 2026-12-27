@@ -137,7 +137,9 @@ Contribution guidelines:
 * [BCjobs.ca](https://www.bcjobs.ca/) (jobs in British Columbia)
 * [CareerBeacon](https://www.careerbeacon.com/)
 * [Jobillico](https://www.jobillico.com/en)
+* [k12.careers](https://k12.careers/) (K-12 teaching jobs)
 * [Monster](https://www.monster.ca/)
+* [VitalHires](https://vitalhires.io/) (healthcare jobs)
 * [WorkBC](https://www.workbc.ca/) (jobs in British Columbia)
 
 ## USA
