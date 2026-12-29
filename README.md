@@ -84,6 +84,7 @@ Contribution guidelines:
 * [Monster](https://www.monster.ie/)
 
 ## Netherlands
+* [Dutch Sponsor Jobs](https://listingrail.com/jobs/netherlands/) (EN, IND sponsor & 2026 salary threshold badges)
 * [Monster](https://www.monsterboard.nl/)
 * [Werk](https://www.monsterboard.nl/)
 
